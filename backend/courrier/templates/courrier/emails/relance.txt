@@ -1,0 +1,18 @@
+DAG / CDEC — SUIVI DU COURRIER
+RAPPEL N°{{ numero_relance }}
+
+Bonjour {{ cadre_nom }},
+
+Le dossier ci-dessous, qui vous a été confié, dépasse le délai de traitement. Merci de prendre connaissance de ce rappel et de mettre à jour son statut dans l’application.
+
+RÉFÉRENCE : {{ chrono }}
+OBJET : {{ objet }}
+TRANSMIS LE : {{ date_transmission|date:"d/m/Y" }}
+DÉLAI ÉCOULÉ : {{ delai_heures }} h{% if delai_estime %} (estimé, heure manquante){% endif %}
+STATUT ACTUEL : {{ statut }}
+{% if instruction %}
+INSTRUCTION : {{ instruction }}
+{% endif %}
+Merci de procéder au traitement du dossier ou de renseigner son nouvel état dans l’application.
+
+Message généré automatiquement par le système de suivi du courrier DAG / CDEC.

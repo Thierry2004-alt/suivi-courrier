@@ -1,0 +1,5 @@
+Django>=5.0
+djangorestframework
+openpyxl
+reportlab>=4.2.0
+mysqlclient>=2.2.1
